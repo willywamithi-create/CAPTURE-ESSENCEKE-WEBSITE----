@@ -1,0 +1,6 @@
+{
+  "files.autoSave": "onFocusChange",
+  "editor.defaultFormatter": "GitHub.copilot-chat",
+  "window.autoDetectColorScheme": true,
+  "window.density.editorTabHeight": "compact"
+}
