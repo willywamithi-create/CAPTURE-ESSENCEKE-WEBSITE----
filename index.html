@@ -931,11 +931,15 @@
             .about-image {
                 width: min(260px, 100%);
                 height: min(260px, 100%);
+                margin: 0 auto;
             }
             .portfolio-item {
                 min-height: auto;
             }
-            .portfolio-video {
+            .portfolio-item[style*="9 / 16"] {
+                max-height: 500px; /* Give portrait videos a taller max-height on mobile */
+            }
+            .portfolio-item[style*="16 / 9"] .portfolio-video {
                 max-height: 260px;
             }
             .service-card,
@@ -992,7 +996,7 @@
             .portfolio-item {
                 border-radius: 20px;
             }
-            .portfolio-video {
+            .portfolio-item[style*="16 / 9"] .portfolio-video {
                 max-height: 220px;
             }
             .about-image {
@@ -1012,6 +1016,9 @@
             }
             .film-grain {
                 opacity: 0.01;
+            }
+            .about-image {
+                transform: translateX(0);
             }
         }
 
